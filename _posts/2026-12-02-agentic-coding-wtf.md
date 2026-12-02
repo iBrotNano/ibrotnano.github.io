@@ -22,7 +22,7 @@ When you open OpenCode you already will see it. A prompt you know from any other
 
 ## Skills
 
-Skills are the next step. If you have defined a really good prompt, and want to use it often, than make a skill out of it. A skill is nothing more than a folder or file OpenCode can find. [Skills | OpenCode](https://opencode.ai/docs/skills/) tells you where you can place your own skills.
+Skills are the next step. If you have defined a really good prompt, and want to use it often, than make a skill out of it. A skill is nothing more than a folder or file OpenCode can find. [Skills](https://opencode.ai/docs/skills/) tells you where you can place your own skills.
 
 In that folder you can create a markdown file with your prompt. Thats basically it. Now you can reference your skill by `@skill-name` in your OpenCode prompt or in other skills, agents or commands.
 
@@ -30,7 +30,7 @@ Congratulations! You have taught OpenCode something new.
 
 ## Agents
 
-Think about skills as what can be done. Agents describe who can do something. Like skills it is just another markdown file in a folder. [Agents | OpenCode](https://opencode.ai/docs/agents/)
+Think about skills as what can be done. Agents describe who can do something. Like skills it is just another markdown file in a folder. [Agents](https://opencode.ai/docs/agents/)
 
 Describe what the agents task is. It can be a reviewer, an architect, a tester or any other role you want to define. Describe what the agent should focus on and how it should approach its tasks. Don't forget to use the skills already defined. Reference them with `@skill-name` and compose them to a nice little coworker for specific tasks.
 
