@@ -1,4 +1,8 @@
-# Agentic Coding WTF
+---
+title: Agentic Coding WTF
+date: 2026-12-02 23:11:00 +0200
+categories: [ai, agentic coding, coding, development, opencode, agents, skills, commands]
+---
 
 I am currently exploring the concept of agentic coding and trying to understand its implications and applications. I am using OpenCode as my open source sidekick. It might be a good choice for you, if you want to experiment with agentic coding yourself and don't want to pay money for a commercial solution at the moment. With OpenCode you can learn the concepts, too.
 
